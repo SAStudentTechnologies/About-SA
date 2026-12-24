@@ -116,22 +116,20 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#8995b2;font-size:1
 
 <section id="recruitment">
  <div class="wrap">
-  <div class="section-head"><div class="kicker">Join the crew</div><h2>RECRUITMENT NUMBERS</h2><p>Interested in joining SA Student Technologies? Reach out to our team.</p></div>
+  <div class="section-head"><div class="kicker">Join the crew</div><h2>RECRUITMENT</h2><p>Interested in joining SA Student Technologies? Get in touch with our official team email.</p></div>
   <div class="about-grid">
    <article class="panel">
-    <div class="icon">☎</div>
-    <h3>Aditya · CEO</h3>
-    <div class="actions"><a class="btn secondary" href="tel:9666182992">9666182992</a><button class="btn secondary copy-phone" type="button" data-phone="9666182992">Copy number</button></div>
-   </article>
-   <article class="panel">
-    <div class="icon">☎</div>
-    <h3>Sarthak · Admin</h3>
-    <div class="actions"><a class="btn secondary" href="tel:9000890288">9000890288</a><button class="btn secondary copy-phone" type="button" data-phone="9000890288">Copy number</button></div>
+    <div class="icon">✉</div>
+    <h3>Official SA Email</h3>
+    <div class="actions"><a class="btn secondary" href="mailto:saalc6769@gmail.com?subject=SA%20Student%20Technologies%20Recruitment&amp;body=Hello%2C%20I%20would%20like%20to%20get%20recruited%20for%20SA%20Student%20Technologies.%0A%0AName%3A%20%0AAge%3A%20%0ASchool%3A%20">saalc6769@gmail.com</a><button class="btn secondary copy-email" type="button" data-email="saalc6769@gmail.com">Copy email</button></div>
+    <p style="margin-top:18px">Contact us anytime to get recruited at:<br><strong style="color:#f7f9ff">saalc6769@gmail.com</strong></p>
    </article>
   </div>
   <p class="note" style="margin-top:22px;font-size:13px;line-height:1.8">
-   <strong style="color:#f7f9ff">NOTE:</strong> Calls may be declined as the CEO or/and Admin may be busy.
-   Recommended time to call is Sunday afternoons, though calls still have a chance of being declined.
+   <strong style="color:#f7f9ff">Please include the following details:</strong><br>
+   Name:<br>Age:<br>School:<br><br>
+   <strong style="color:#f7f9ff">Start your email with:</strong><br>
+   Hello, I would like to get recruited for SA Student Technologies.
   </p>
  </div>
 </section>
@@ -145,9 +143,9 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:#8995b2;font-size:1
 <footer><div class="wrap foot"><div><strong>SA STUDENT TECHNOLOGIES</strong><br>Student-led ideas. Future-focused learning.</div><div>© 2026 SA Student Technologies · An independent student initiative</div></div></footer>
 <script>
 document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.querySelector('nav').classList.remove('open')));
-document.querySelectorAll('.copy-phone').forEach(button=>{
+document.querySelectorAll('.copy-email').forEach(button=>{
   button.addEventListener('click', async ()=>{
-    const number = button.dataset.phone;
+    const number = button.dataset.email;
     const originalText = button.textContent;
     try {
       await navigator.clipboard.writeText(number);
